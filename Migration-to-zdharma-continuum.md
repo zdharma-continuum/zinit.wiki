@@ -4,6 +4,6 @@ Since `@psprint` deleted the original repo, `zinit` and maybe some other `zdharm
 
 1. Change all references to `zdharma`, `Zsh-Packages` or `zinit-zsh` in your dotfiles (such as .zshrc, .zprofile or any file sourced within) to `zdharma-continuum` ([example](https://github.com/alichtman/dotfiles/commit/d70fa490d8b6bbeb85359501a6e835f5d579743b))
 2. Set `zinit` git remote url in the zinit repo: `git remote set-url origin https://github.com/zdharma-continuum/zinit.git && git pull`
-3. Run `exec zsh && zinit update` to re-source your dotfiles and update zinit
+3. Kill all `zsh` / `tmux` sessions, start a new session (or re-source your dotfiles), and run `zinit update`.
 
 Alternatively, if you're having issues with step 2 you can reinstall `zinit` completely by deleting the `.zinit` folder (by default) or the folder you installed `zinit` in, and then following [the installation instructions](..#Install) in this repo.
