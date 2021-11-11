@@ -1,4 +1,4 @@
-# Migrating from the zdharma repo to this mirror
+# Migrating from the zdharma repo to zdharma-continuum
 
 When psprint deleted the original repository, `zinit` and some other
 `zdharma` applications were broken. The reason behind that being that 
