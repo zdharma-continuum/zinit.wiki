@@ -1,6 +1,6 @@
 # Migrating from the zdharma repo to this mirror
 
-When `@psprint` deleted the original repository, `zinit` and some other
+When psprint deleted the original repository, `zinit` and some other
 `zdharma` applications were broken. The reason behind that being that 
 `zinit` is set to pull from the `zdharma` repo, which is now gone. 
 Plugins hosted by the `zdharma` organization were broken in the same way. 
