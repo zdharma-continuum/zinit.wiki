@@ -1,11 +1,12 @@
 # Migrating from the zdharma repo to this mirror
 
-Since `@psprint` deleted the original repo, `zinit` and maybe some other
-`zdharma` applications are currently broken. The reason is that `zinit` is
-trying to pull from the `zdharma` repo, which is gone. Plugins made by `zdharma`
-are broken in the same way. To get rid of the git errors and to restore the
-ability to receive updates to this fork when those are available,
-follow these steps:
+When `@psprint` deleted the original repository, `zinit` and some other
+`zdharma` applications were broken. The reason behind that being that 
+`zinit` is set to pull from the `zdharma` repo, which is now gone. 
+Plugins hosted by the `zdharma` organization were broken in the same way. 
+
+To get rid of the git errors and to restore the ability to receive updates from
+this fork, follow these steps:
 
 1. Change all references to `zdharma`, `Zsh-Packages` or `zinit-zsh` in your
 dotfiles (such as .zshrc, .zprofile or any file sourced within) to
