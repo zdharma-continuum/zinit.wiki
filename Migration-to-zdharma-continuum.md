@@ -32,3 +32,9 @@ Alternatively, if you're having issues with step 2 you can reinstall `zinit`
 completely by deleting the `~/.zinit` folder (default) or whatever folder you
 installed `zinit` in, and then following
 [the installation instructions](..#Install) in this repo.
+
+# Legacy issues
+
+If you want to explore the issues on the original repo you do so at:
+
+https://issueexplorer.com/repo/zdharma/zinit
