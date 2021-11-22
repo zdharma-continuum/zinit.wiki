@@ -5,10 +5,11 @@ Compiling Zinit (zcompile)…
 Reloading Zinit for the current session…
 ```
 
-We updated zinit's main branch from `master` to `main`. 
+We updated zinit's main branch from `master` to `main`. (See
+https://github.com/zdharma-continuum/zinit/pull/100 for details)
 
-`zinit self-update` will try to update the branch locally. If it fails 
-please try the following:
+`zinit self-update` will try to update the branch locally. If it fails
+you can try the following:
 
 ```zsh
 cd ${ZINIT[BIN_DIR]}
