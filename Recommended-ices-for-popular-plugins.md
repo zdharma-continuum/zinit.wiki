@@ -13,6 +13,24 @@ zinit wait light-mode \
 for argoproj/argo-cd
 ```
 
+# brew
+
+```zsh
+zinit wait \
+  as"null" \
+  depth"3" \
+  sbin"bin/brew" \
+  atclone'./bin/brew update --preinstall &&
+          ln -sf $PWD/completions/zsh/_brew $ZINIT[COMPLETIONS_DIR] &&
+          rm -f brew.zsh &&
+          ./bin/brew shellenv --dummy-arg > brew.zsh &&
+          zcompile brew.zsh' \
+  atclone"%atpull" \
+  src'brew.zsh' \
+  nocompletions \
+  for Homebrew/brew
+```
+
 # kubectx
 
 ```zsh
