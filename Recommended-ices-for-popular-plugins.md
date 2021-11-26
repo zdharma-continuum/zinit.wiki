@@ -1,6 +1,6 @@
 Please add your settings below!
 
-# argocd
+# [argocd](https://github.com/argoproj/argo-cd)
 
 ```zsh
 zinit wait light-mode \
@@ -13,7 +13,7 @@ zinit wait light-mode \
 for argoproj/argo-cd
 ```
 
-# brew
+# [🍺 brew](https://brew.sh/)
 
 ```zsh
 zinit wait \
@@ -31,7 +31,7 @@ zinit wait \
   for Homebrew/brew
 ```
 
-# kubectx
+# [kubectx](https://github.com/ahmetb/kubectx)
 
 ```zsh
 zinit wait light-mode \
