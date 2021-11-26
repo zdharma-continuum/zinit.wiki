@@ -1,6 +1,6 @@
 Please add your settings below!
 
-# [Argo CD](https://github.com/argoproj/argo-cd)
+# [🦑 Argo CD](https://github.com/argoproj/argo-cd)
 
 ```zsh
 zinit wait light-mode \
