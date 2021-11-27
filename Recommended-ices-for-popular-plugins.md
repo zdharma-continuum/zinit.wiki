@@ -31,6 +31,19 @@ zinit wait \
   for Homebrew/brew
 ```
 
+# [jq](https://github.com/stedolan/jq)
+
+```zsh
+zinit if'(( ! ${+commands[jq]} ))' \
+  wait lucid as"null" \
+  atclone'autoreconf -fi &&
+          ./configure --with-oniguruma=builtin &&
+          make &&
+          ln -sfv jq.1 $ZPFX/man/man1' \
+  sbin"jq" \
+  for stedolan/jq
+```
+
 # [kubectx](https://github.com/ahmetb/kubectx)
 
 ```zsh
