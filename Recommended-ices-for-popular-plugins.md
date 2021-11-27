@@ -39,7 +39,7 @@ zinit if'(( ! ${+commands[jq]} ))' \
   atclone'autoreconf -fi &&
           ./configure --with-oniguruma=builtin &&
           make &&
-          ln -sfv jq.1 $ZPFX/man/man1' \
+          ln -sfv $PWD/jq.1 $ZPFX/man/man1' \
   sbin"jq" \
   for stedolan/jq
 ```
