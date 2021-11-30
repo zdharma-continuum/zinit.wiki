@@ -18,7 +18,10 @@ set the new repository as the git remote:
 
 ```shell
 git remote set-url origin https://github.com/zdharma-continuum/zinit.git
-git pull
+git fetch origin
+git branch -m master main
+git branch -u origin/main main
+git remote set-head origin -a
 ```
 
 3. Kill all `zsh` / `tmux` sessions, start a new session (or re-source your
