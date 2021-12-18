@@ -13,6 +13,16 @@ dotfiles (such as .zshrc, .zprofile or any file sourced within) to
 `zdharma-continuum`
 ([example](https://github.com/alichtman/dotfiles/commit/d70fa490d8b6bbeb85359501a6e835f5d579743b))
 
+For the default added annexes, change them to
+```shell
+zinit light-mode for \                                                      
+    zdharma-continuum/zinit-annex-as-monitor \                              
+    zdharma-continuum/zinit-annex-bin-gem-node \                            
+    zdharma-continuum/zinit-annex-patch-dl \                                
+    zdharma-continuum/zinit-annex-rust
+```
+
+
 2. In your zinit installation directory (by default `~/.zinit/bin`),
 set the new repository as the git remote:
 
@@ -26,6 +36,12 @@ git remote set-head origin -a
 
 3. Kill all `zsh` / `tmux` sessions, start a new session (or re-source your
 dotfiles), and run:
+
+```shell
+zinit delete --clean
+```
+
+so that the cached reference to `zdharma` repositories are removed, then
 
 ```shell
 zinit update
