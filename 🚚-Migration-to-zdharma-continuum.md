@@ -22,6 +22,16 @@ zinit light-mode for \
     zdharma-continuum/zinit-annex-rust
 ```
 
+You can use the following command to automatically do make the changes for you. Be sure to double check the results and fix any issues before continuing.
+```
+find . -name '.git*' -type d -prune -name '.idea*' -type d -prune -o -type f -print0 | 
+  xargs -0 sed -i \
+    -e 's@(zdharma|Zsh-Packages|zinit-zsh)/@zdharma-continuum/@' \
+    -e 's@/z-a-readurl@/zinit-annex-readurl@' \
+    -e 's@/z-a-bin-gem-node@/zinit-annex-bin-gem-node@' \
+    -e 's@/z-a-bin-rust@/zinit-annex-rust@' \
+    -e 's@/z-a-patch-dl@/zinit-annex-patch-dl@'
+```
 
 2. In your zinit installation directory (by default `~/.zinit/bin`),
 set the new repository as the git remote:
