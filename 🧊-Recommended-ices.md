@@ -6,15 +6,18 @@ Last updated: 01/01/2022
 
 ## Setup
 
+
 Most if not all of the programs require the `zinit-annex-gem-bin-node`.
+
 Add the following snippet as the first plugin in your configuration:
 
 ```zsh
-zinit light-mode for zdharma-continuum/zinit-annex-gem-bin-node
+zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 ```
 
-The following snippet sets a variable to determine the correct binary to download. It isn't required, but
-as of 01/01/2022, `zinit` binary selection will choose the wrong binary for some projects.
+The following snippet sets a variable to determine correct binary to download. It isn't requred, but
+as of 01/01/2022, `zinit` binary selection will choose the wrong binary for some projects. I'm
+working on a PR to address this.
 
 ```zsh
 case "$OSTYPE" in
@@ -52,17 +55,24 @@ zinit for \
 
 ### [delta](https://github.com/dandavison/delta)
 
-requirements: `zinit-annex-gem-bin-node`
-
 ```zsh
 zinit for \
     sbin'**/delta -> delta' \
   dandavison/delta
 ```
 
+### [exa](https://github.com/ogham/exa)
+
+```zsh
+zinit for \
+    sbin'**/exa -> exa'
+    atclone'cp -vf completions/exa.zsh _exa'  \
+  ogham/exa
+```
+
 ### [fd](https://github.com/sharkdp/fd)
 
-A simple, fast, and user-friendly alternative to 'find'.
+A simple, fast and user-friendly alternative to 'find'.
 
 ```zsh
 zinit for \
@@ -98,9 +108,8 @@ zinit for \
 
 ### [glow](https://github.com/charmbracelet/glow)
 
-Glow is a terminal-based markdown reader designed from the ground up to bring
+Glow is a terminal based markdown reader designed from the ground up to bring
 out the beauty—and power—of the CLI.
-requirements: `zinit-annex-gem-bin-node`
 
 ```zsh
 zinit for \
@@ -180,7 +189,7 @@ zinit for \
   ahmetb/kubectx
 ```
 
-### [Neovim](https://github.com/neovim/neovim)
+### [neovim](https://github.com/neovim/neovim)
 
 ```zsh
 zinit for \
