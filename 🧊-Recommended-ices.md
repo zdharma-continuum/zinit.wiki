@@ -143,7 +143,7 @@ zinit for \
   Homebrew/brew
 ```
 
-### hyperfine [hyperfine](https://github.com/sharkdp/hyperfine)
+### [hyperfine](https://github.com/sharkdp/hyperfine)
 
 ```zsh
 zinit for \
