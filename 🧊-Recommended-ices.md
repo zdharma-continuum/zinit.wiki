@@ -2,7 +2,7 @@
 
 ## Setup
 
-Most if not all of the programs require the `zinit-annex-gem-bin-node`.
+Most if not all of the programs require the `zinit-annex-bin-gem-node`.
 
 Add the following snippet as the first plugin in your configuration:
 
@@ -18,13 +18,15 @@ working on a PR to address this.
 case "$OSTYPE" in
   linux*) bpick='*((#s)|/)*(linux|musl)*((#e)|/)*' ;;
   darwin*) bpick='*(macos|darwin)*' ;;
-  *) error 'unsupported system -- some cli programs might not work' ;;
+  *) echo 'WARN: unsupported system -- some cli programs might not work' ;;
 esac
 ```
 
 ## Programs & Plugins list
 
-### [argo cd](https://github.com/argoproj/argo-cd)
+### [argo-cd](https://github.com/argoproj/argo-cd)
+
+Declarative continuous delivery with a fully-loaded UI.
 
 ```zsh
 zinit for \
@@ -42,6 +44,8 @@ zinit for \
 
 ### [bat](https://github.com/sharkdp/bat)
 
+A cat(1) clone with syntax highlighting and Git integration.
+
 ```zsh
 zinit for \
     sbin'**/bat -> bat' \
@@ -50,6 +54,8 @@ zinit for \
 
 ### [delta](https://github.com/dandavison/delta)
 
+A syntax-highlighting pager for git, diff, and grep output
+
 ```zsh
 zinit for \
     sbin'**/delta -> delta' \
@@ -57,6 +63,8 @@ zinit for \
 ```
 
 ### [exa](https://github.com/ogham/exa)
+
+A modern replacement for ‘ls’.
 
 ```zsh
 zinit for \
@@ -84,7 +92,7 @@ zinit for \
     as'command' \
     from'gh-r'  \
     sbin'fzf'   \
-  junegunn/fzf-bin
+  junegunn/fzf
 ```
 
 ### [git-sizer](https://github.com/github/git-sizer)
@@ -103,7 +111,7 @@ zinit for \
 
 ### [glow](https://github.com/charmbracelet/glow)
 
-Glow is a terminal based markdown reader designed from the ground up to bring
+Glow is a terminal-based markdown reader designed from the ground up to bring
 out the beauty—and power—of the CLI.
 
 ```zsh
