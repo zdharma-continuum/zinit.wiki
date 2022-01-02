@@ -82,7 +82,7 @@ zinit for \
     as'command' \
     from'gh-r' \
     sbin'**/fd -> fd' \
-	@sharkdp/fd
+  @sharkdp/fd
 ```
 
 ### fzf-bin
@@ -106,7 +106,7 @@ zinit for \
     bpick"${bpick}" \
     from'gh-r'      \
     sbin'git-sizer' \
-	@github/git-sizer
+  @github/git-sizer
 ```
 
 ### [glow](https://github.com/charmbracelet/glow)
@@ -119,7 +119,7 @@ zinit for \
     as'command' \
     from'gh-r'  \
     sbin'glow'  \
-	charmbracelet/glow
+  charmbracelet/glow
 ```
 
 ### [grex](https://github.com/pemistahl/grex)
@@ -132,7 +132,7 @@ zinit for \
     from'gh-r'  \
     as'command' \
     sbin'grex'  \
-	pemistahl/grex
+  pemistahl/grex
 ```
 
 ### [homebrew](https://brew.sh/)
