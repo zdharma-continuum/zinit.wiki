@@ -1,11 +1,6 @@
-# Zinit - ZSH configuration framework
-
-Rarely used programs are offloaded here.
-
-Last updated: 01/01/2022
+# Programs & Plugin configurations
 
 ## Setup
-
 
 Most if not all of the programs require the `zinit-annex-gem-bin-node`.
 
@@ -15,7 +10,7 @@ Add the following snippet as the first plugin in your configuration:
 zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 ```
 
-The following snippet sets a variable to determine correct binary to download. It isn't requred, but
+The following snippet sets a variable to determine the correct binary to download. It isn't required, but
 as of 01/01/2022, `zinit` binary selection will choose the wrong binary for some projects. I'm
 working on a PR to address this.
 
