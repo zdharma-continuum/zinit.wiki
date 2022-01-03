@@ -90,12 +90,22 @@ zinit for \
 
 ### fzf-bin
 
-```
+```zsh
 zinit for \
-    as'command' \
-    from'gh-r'  \
-    sbin'fzf'   \
-  junegunn/fzf
+    atclone'mkdir -p $ZPFX/{bin,man/man1}' \
+    atpull'%atclone' \
+    from'gh-r' \
+    dl'
+      https://raw.githubusercontent.com/junegunn/fzf/master/shell/completion.zsh -> _fzf_completion;
+      https://raw.githubusercontent.com/junegunn/fzf/master/shell/key-bindings.zsh -> key-bindings.zsh;
+      https://raw.githubusercontent.com/junegunn/fzf/master/man/man1/fzf-tmux.1 -> $ZPFX/man/man1/fzf-tmux.1;
+      https://raw.githubusercontent.com/junegunn/fzf/master/man/man1/fzf.1 -> $ZPFX/man/man1/fzf.1' \
+    id-as'junegunn/fzf' \
+    nocompile \
+    pick'/dev/null' \
+    sbin'fzf' \
+    src'key-bindings.zsh' \
+  @junegunn/fzf
 ```
 
 ### [git-sizer](https://github.com/github/git-sizer)
@@ -151,9 +161,9 @@ zinit for \
       && ./bin/brew shellenv --dummy-arg > brew.zsh \
       && zcompile brew.zsh' \
     depth'3' \
-    nocompletions \
+    nocompletions  \
     sbin'bin/brew' \
-    src'brew.zsh' \
+    src'brew.zsh'  \
     wait \
   Homebrew/brew
 ```
@@ -178,9 +188,9 @@ zinit for \
       && ln -sfv $PWD/jq.1 $ZPFX/man/man1' \
     as'null' \
     if'(( ! ${+commands[jq]} ))' \
-    lucid \
+    lucid    \
     sbin'jq' \
-    wait \
+    wait     \
   stedolan/jq
 ```
 
@@ -212,7 +222,7 @@ zinit for \
 zinit for \
     from'gh-r'  \
     sbin'**/rg -> rg' \
-  BurntSushi/ripgrep
+  burntSushi/ripgrep
 ```
 
 ### [shfmt](https://github.com/mvdan/sh)
@@ -220,7 +230,7 @@ zinit for \
 ```zsh
 zinit for \
     bpick"${bpick}" \
-    from'gh-r'  \
+    from'gh-r'      \
     sbin'shfmt* -> shfmt' \
   @mvdan/sh
 ```
