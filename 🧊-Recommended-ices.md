@@ -26,7 +26,7 @@ esac
 
 ### [argo-cd](https://github.com/argoproj/argo-cd)
 
-Declarative continuous delivery with a fully-loaded UI.
+A Powerful declarative continuous delivery pipeline with a fully-loaded UI.
 
 ```zsh
 zinit for \
@@ -48,6 +48,7 @@ A cat(1) clone with syntax highlighting and Git integration.
 
 ```zsh
 zinit for \
+    from'gh-r' \
     sbin'**/bat -> bat' \
   @sharkdp/bat \
 ```
@@ -58,6 +59,7 @@ A syntax-highlighting pager for git, diff, and grep output
 
 ```zsh
 zinit for \
+    from'gh-r' \
     sbin'**/delta -> delta' \
   dandavison/delta
 ```
@@ -68,6 +70,7 @@ A modern replacement for ‘ls’.
 
 ```zsh
 zinit for \
+    from'gh-r' \
     sbin'**/exa -> exa'
     atclone'cp -vf completions/exa.zsh _exa'  \
   ogham/exa
@@ -75,7 +78,7 @@ zinit for \
 
 ### [fd](https://github.com/sharkdp/fd)
 
-A simple, fast and user-friendly alternative to 'find'.
+A simple, fast, and user-friendly alternative to 'find'.
 
 ```zsh
 zinit for \
@@ -129,8 +132,8 @@ user-provided test cases.
 
 ```zsh
 zinit for \
-    from'gh-r'  \
     as'command' \
+    from'gh-r'  \
     sbin'grex'  \
   pemistahl/grex
 ```
@@ -159,6 +162,7 @@ zinit for \
 
 ```zsh
 zinit for \
+    from'gh-r'  \
     sbin'**/hyperfine -> hyperfine' \
   @sharkdp/hyperfine
 ```
@@ -196,7 +200,8 @@ zinit for \
 
 ```zsh
 zinit for \
-    bpick"${bpick}"           \
+    bpick"${bpick}" \
+    from'gh-r'      \
     sbin'**/bin/nvim -> nvim' \
   neovim/neovim
 ```
@@ -205,6 +210,7 @@ zinit for \
 
 ```zsh
 zinit for \
+    from'gh-r'  \
     sbin'**/rg -> rg' \
   BurntSushi/ripgrep
 ```
@@ -214,6 +220,7 @@ zinit for \
 ```zsh
 zinit for \
     bpick"${bpick}" \
+    from'gh-r'  \
     sbin'shfmt* -> shfmt' \
   @mvdan/sh
 ```
