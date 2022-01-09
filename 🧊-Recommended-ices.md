@@ -22,14 +22,40 @@ case "$OSTYPE" in
 esac
 ```
 
-## Programs & Plugins list
+# Zinit - ZSH configuration framework
 
-### [argo-cd](https://github.com/argoproj/argo-cd)
+Rarely used programs are offloaded here.
 
-A Powerful declarative continuous delivery pipeline with a fully-loaded UI.
+Last updated: 01/01/2022
+
+## Setup
+
+Most if not all of the programs require `zinit-annex-gem-bin-node`.
+
+Add the following snippet as the first plugin in your configuration:
 
 ```zsh
-zinit for \
+zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
+```
+
+The following snippet sets a variable to determine correct binary to download. It isn't requred, but
+as of 01/01/2022, `zinit` binary selection will choose the wrong binary for some projects. I'm
+working on a PR to address this.
+
+```zsh
+case "$OSTYPE" in
+  linux*) bpick='*((#s)|/)*(linux|musl)*((#e)|/)*' ;;
+  darwin*) bpick='*(macos|darwin)*' ;;
+  *) error 'unsupported system -- some cli programs might not work' ;;
+esac
+```
+
+## Programs & Plugins list
+
+### [argo cd](https://github.com/argoproj/argo-cd)
+
+```zsh
+zi for \
     as'completions' \
     atclone'
       ./argocd* completion zsh > _argocd' \
@@ -44,10 +70,8 @@ zinit for \
 
 ### [bat](https://github.com/sharkdp/bat)
 
-A cat(1) clone with syntax highlighting and Git integration.
-
 ```zsh
-zinit for \
+zi for \
     from'gh-r' \
     sbin'**/bat -> bat' \
   @sharkdp/bat \
@@ -55,10 +79,8 @@ zinit for \
 
 ### [delta](https://github.com/dandavison/delta)
 
-A syntax-highlighting pager for git, diff, and grep output
-
 ```zsh
-zinit for \
+zi for \
     from'gh-r' \
     sbin'**/delta -> delta' \
   dandavison/delta
@@ -66,46 +88,46 @@ zinit for \
 
 ### [exa](https://github.com/ogham/exa)
 
-A modern replacement for ‘ls’.
-
 ```zsh
-zinit for \
+zi for \
     from'gh-r' \
-    sbin'**/exa -> exa'
+    sbin'**/exa -> exa' \
     atclone'cp -vf completions/exa.zsh _exa'  \
   ogham/exa
 ```
 
 ### [fd](https://github.com/sharkdp/fd)
 
-A simple, fast, and user-friendly alternative to 'find'.
+A simple, fast and user-friendly alternative to 'find'.
 
 ```zsh
-zinit for \
+zi for \
     as'command' \
-    from'gh-r' \
+    from'gh-r'  \
     sbin'**/fd -> fd' \
   @sharkdp/fd
+```
+
+### [fx](https://github.com/antonmedv/fx)
+
+Command-line tool and terminal JSON viewer
+
+```zsh
+zi for \
+    as'command' \
+    from'gh-r'  \
+    sbin'**/fd -> fd' \
+  @antonmedv/fx
 ```
 
 ### fzf-bin
 
 ```zsh
-zinit for \
-    atclone'mkdir -p $ZPFX/{bin,man/man1}' \
-    atpull'%atclone' \
-    from'gh-r' \
-    dl'
-      https://raw.githubusercontent.com/junegunn/fzf/master/shell/completion.zsh -> _fzf_completion;
-      https://raw.githubusercontent.com/junegunn/fzf/master/shell/key-bindings.zsh -> key-bindings.zsh;
-      https://raw.githubusercontent.com/junegunn/fzf/master/man/man1/fzf-tmux.1 -> $ZPFX/man/man1/fzf-tmux.1;
-      https://raw.githubusercontent.com/junegunn/fzf/master/man/man1/fzf.1 -> $ZPFX/man/man1/fzf.1' \
-    id-as'junegunn/fzf' \
-    nocompile \
-    pick'/dev/null' \
-    sbin'fzf' \
-    src'key-bindings.zsh' \
-  @junegunn/fzf
+zi for \
+    as'command' \
+    from'gh-r'  \
+    sbin'fzf'   \
+  junegunn/fzf-bin
 ```
 
 ### [git-sizer](https://github.com/github/git-sizer)
@@ -114,7 +136,7 @@ Compute various size metrics for a Git repository, flagging those that might
 cause problems.
 
 ```zsh
-zinit for \
+zi for \
     as'command'     \
     bpick"${bpick}" \
     from'gh-r'      \
@@ -124,11 +146,11 @@ zinit for \
 
 ### [glow](https://github.com/charmbracelet/glow)
 
-Glow is a terminal-based markdown reader designed from the ground up to bring
+Glow is a terminal based markdown reader designed from the ground up to bring
 out the beauty—and power—of the CLI.
 
 ```zsh
-zinit for \
+zi for \
     as'command' \
     from'gh-r'  \
     sbin'glow'  \
@@ -141,9 +163,9 @@ A command-line tool and library for generating regular expressions from
 user-provided test cases.
 
 ```zsh
-zinit for \
-    as'command' \
+zi for \
     from'gh-r'  \
+    as'command' \
     sbin'grex'  \
   pemistahl/grex
 ```
@@ -151,7 +173,7 @@ zinit for \
 ### [homebrew](https://brew.sh/)
 
 ```zsh
-zinit for \
+zi for \
     as'null' \
     atclone'%atpull' \
     atpull'
@@ -161,18 +183,18 @@ zinit for \
       && ./bin/brew shellenv --dummy-arg > brew.zsh \
       && zcompile brew.zsh' \
     depth'3' \
-    nocompletions  \
+    nocompletions \
     sbin'bin/brew' \
-    src'brew.zsh'  \
+    src'brew.zsh' \
     wait \
-  Homebrew/brew
+  homebrew/brew
 ```
 
 ### [hyperfine](https://github.com/sharkdp/hyperfine)
 
 ```zsh
-zinit for \
-    from'gh-r'  \
+zi for \
+    from'gh-r' \
     sbin'**/hyperfine -> hyperfine' \
   @sharkdp/hyperfine
 ```
@@ -180,24 +202,25 @@ zinit for \
 ### [jq](https://github.com/stedolan/jq)
 
 ```zsh
-zinit for \
+zi for \
     atclone'
       autoreconf -fi \
       && ./configure --with-oniguruma=builtin \
       && make \
       && ln -sfv $PWD/jq.1 $ZPFX/man/man1' \
     as'null' \
+    from'gh-r' \
     if'(( ! ${+commands[jq]} ))' \
-    lucid    \
+    lucid \
     sbin'jq' \
-    wait     \
+    wait \
   stedolan/jq
 ```
 
 ### [kubectx](https://github.com/ahmetb/kubectx)
 
 ```zsh
-zinit for \
+zi for \
     bpick'kubectx;kubens' \
     from'gh-r' \
     light-mode \
@@ -209,28 +232,41 @@ zinit for \
 ### [neovim](https://github.com/neovim/neovim)
 
 ```zsh
-zinit for \
+zi for \
     bpick"${bpick}" \
-    from'gh-r'      \
     sbin'**/bin/nvim -> nvim' \
+    ver'nightly' \
   neovim/neovim
 ```
 
 ### [ripgrep](https://github.com/burntSushi/ripgrep)
 
 ```zsh
-zinit for \
-    from'gh-r'  \
+zi for \
+    from'gh-r' \
     sbin'**/rg -> rg' \
-  burntSushi/ripgrep
+  BurntSushi/ripgrep
 ```
 
 ### [shfmt](https://github.com/mvdan/sh)
 
 ```zsh
-zinit for \
+zi for \
     bpick"${bpick}" \
-    from'gh-r'      \
     sbin'shfmt* -> shfmt' \
   @mvdan/sh
+```
+
+### [stow](https://github.com/aspiers/stow)
+
+```zsh
+zi for \
+    as'program' 
+    atpull'%atclone'
+    atclone"
+      autoreconf -iv \
+      && ./configure" \
+    make'bin/stow' \
+    pick'bin/stow' \
+  @aspiers/stow
 ```
