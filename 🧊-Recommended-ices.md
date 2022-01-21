@@ -49,6 +49,20 @@ zi for \
   @sharkdp/bat \
 ```
 
+### [cmatrix](https://github.com/abishekvashok/cmatrix)
+
+Terminal based "The Matrix" like implementation
+
+```zsh
+zi for \
+    as'program' \
+    atclone"./configure --prefix=$ZPRFX > /dev/null" \
+    atpull'%atclone' \
+    make"-j PREFIX=${ZPRFX} install > /dev/null" \
+    pick"cmatrix" \
+  abishekvashok/cmatrix
+```
+
 ### [delta](https://github.com/dandavison/delta)
 
 ```zsh
@@ -102,6 +116,19 @@ zi for \
   junegunn/fzf-bin
 ```
 
+### [gh](https://github.com/cli/cli)
+
+GitHub’s official command-line tool
+
+```zsh
+zi for \
+    as'command' \
+    bpick"${bpick}" \
+    from'gh-r' \
+    sbin'gh*/bin/gh' \
+  cli/cli
+```
+
 ### [git-sizer](https://github.com/github/git-sizer)
 
 Compute various size metrics for a Git repository, flagging those that might
@@ -118,14 +145,15 @@ zi for \
 
 ### [glow](https://github.com/charmbracelet/glow)
 
-Glow is a terminal based markdown reader designed from the ground up to bring
+Glow is a terminal-based markdown reader designed from the ground up to bring
 out the beauty—and power—of the CLI.
 
 ```zsh
 zi for \
     as'command' \
+    bpick"${bpick}" \
     from'gh-r'  \
-    sbin'glow'  \
+    sbin'glow* -> glow' \
   charmbracelet/glow
 ```
 
@@ -201,6 +229,19 @@ zi for \
   ahmetb/kubectx
 ```
 
+### [neofetch](https://github.com/dylanaraps/neofetch)
+
+A command-line system information tool
+
+```zsh
+zi for \
+    as'program' \
+    atpull'%atclone' \
+    make"-j PREFIX=${ZPRFX} install > /dev/null" \
+    pick"neofetch" \
+  dylanaraps/neofetch
+```
+
 ### [neovim](https://github.com/neovim/neovim)
 
 ```zsh
@@ -241,53 +282,4 @@ zi for \
     make'bin/stow' \
     pick"$ZPFX/bin/stow" \
   @aspiers/stow
-```
-
-### [glow](https://github.com/charmbracelet/glow)
-
-Render markdown on the CLI
-
-```zsh
-zi for \
-    bpick"${bpick}" \
-    sbin'glow* -> glow' \
-  charmbracelet/glow
-```
-
-### [gh](https://github.com/cli/cli)
-
-GitHub’s official command-line tool
-
-```zsh
-zi for \
-    bpick"${bpick}" \
-    sbin'gh*/bin/gh' \
-  cli/cli
-```
-
-### [neofetch](https://github.com/dylanaraps/neofetch)
-
-A command-line system information tool
-
-```zsh
-zi for \
-    as'program' \
-    atpull'%atclone' \
-    make"-j PREFIX=${ZPRFX} install > /dev/null" \
-    pick"neofetch" \
-  dylanaraps/neofetch
-```
-  
-### [cmatrix](https://github.com/abishekvashok/cmatrix)
-
-Terminal based "The Matrix" like implementation
-
-```zsh
-zi for \
-    as'program' \
-    atclone"./configure --prefix=$ZPRFX > /dev/null" \
-    atpull'%atclone' \
-    make"-j PREFIX=${ZPRFX} install > /dev/null" \
-    pick"cmatrix" \
-  abishekvashok/cmatrix
 ```
