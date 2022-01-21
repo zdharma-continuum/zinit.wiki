@@ -242,3 +242,52 @@ zi for \
     pick"$ZPFX/bin/stow" \
   @aspiers/stow
 ```
+
+### [glow](https://github.com/charmbracelet/glow)
+
+Render markdown on the CLI
+
+```zsh
+zi for \
+    bpick"${bpick}" \
+    sbin'glow* -> glow' \
+  charmbracelet/glow
+```
+
+### [gh](https://github.com/cli/cli)
+
+GitHub’s official command-line tool
+
+```zsh
+zi for \
+    bpick"${bpick}" \
+    sbin'gh*/bin/gh' \
+  cli/cli
+```
+
+### [neofetch](https://github.com/dylanaraps/neofetch)
+
+A command-line system information tool
+
+```zsh
+zi for \
+    as'program' \
+    atpull'%atclone' \
+    make"-j PREFIX=${ZPRFX} install > /dev/null" \
+    pick"neofetch" \
+  dylanaraps/neofetch
+```
+  
+### [cmatrix](https://github.com/abishekvashok/cmatrix)
+
+Terminal based "The Matrix" like implementation
+
+```zsh
+zi for \
+    as'program' \
+    atclone"./configure --prefix=$ZPRFX > /dev/null" \
+    atpull'%atclone' \
+    make"-j PREFIX=${ZPRFX} install > /dev/null" \
+    pick"cmatrix" \
+  abishekvashok/cmatrix
+```
