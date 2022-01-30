@@ -300,7 +300,7 @@ zi for \
   @tmux/tmux
 ```
 
-NOTE: As of January 30th, 2022, Linux users need to add additional ice.
+*NOTE*: As of 2022-01-30T03:22:24-05:00, Linux users need to add additional ice.
 
 ```zsh
 bpick'*AppImage*'
