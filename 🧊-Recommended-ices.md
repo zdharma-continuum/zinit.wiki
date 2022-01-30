@@ -291,6 +291,7 @@ accessed, and controlled from a single screen.
 
 ```zsh
 zi for \
+    alias'tmux=$ZPFX/tmux' \
     as'program' \
     from'gh-r' \
     light-mode \
