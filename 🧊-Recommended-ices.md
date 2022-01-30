@@ -283,3 +283,24 @@ zi for \
     pick"$ZPFX/bin/stow" \
   @aspiers/stow
 ```
+
+### [tmux](https://github.com/tmux/tmux)
+
+A terminal multiplexer. It enables a number of terminals to be created,
+accessed, and controlled from a single screen.
+
+```zsh
+zi for \
+    as'program' \
+    from'gh-r' \
+    light-mode \
+    mv'tmux* -> tmux' \
+    pick'tmux' \
+  @tmux/tmux
+```
+
+NOTE: As of January 30th, 2022, Linux users need to add additional ice.
+
+```zsh
+bpick'*AppImage*'
+```
