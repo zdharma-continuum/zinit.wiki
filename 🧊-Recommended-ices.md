@@ -10,18 +10,6 @@ Add the following snippet as the first plugin in your configuration:
 zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 ```
 
-The following snippet sets a variable to determine the correct binary to download. It isn't required, but
-as of 01/01/2022, `zinit` binary selection will choose the wrong binary for some projects. I'm
-working on a PR to address this.
-
-```zsh
-case "$OSTYPE" in
-  linux*) bpick='*((#s)|/)*(linux|musl)*((#e)|/)*' ;;
-  darwin*) bpick='*(macos|darwin)*' ;;
-  *) echo 'WARN: unsupported system -- some cli programs might not work' ;;
-esac
-```
-
 ## Programs & Plugins list
 
 ### [argo cd](https://github.com/argoproj/argo-cd)
@@ -88,7 +76,6 @@ A simple, fast and user-friendly alternative to 'find'.
 
 ```zsh
 zi for \
-    as'command' \
     from'gh-r'  \
     sbin'**/fd -> fd' \
   @sharkdp/fd
@@ -100,20 +87,18 @@ Command-line tool and terminal JSON viewer
 
 ```zsh
 zi for \
-    as'command' \
     from'gh-r'  \
-    sbin'**/fd -> fd' \
+    sbin'**/fx -> fx' \
   @antonmedv/fx
 ```
 
-### fzf-bin
+### fzf
 
 ```zsh
 zi for \
-    as'command' \
     from'gh-r'  \
     sbin'fzf'   \
-  junegunn/fzf-bin
+  junegunn/fzf
 ```
 
 ### [gh](https://github.com/cli/cli)
@@ -122,10 +107,8 @@ GitHub’s official command-line tool
 
 ```zsh
 zi for \
-    as'command' \
-    bpick"${bpick}" \
     from'gh-r' \
-    sbin'gh*/bin/gh' \
+    sbin'**/gh' \
   cli/cli
 ```
 
@@ -136,8 +119,6 @@ cause problems.
 
 ```zsh
 zi for \
-    as'command'     \
-    bpick"${bpick}" \
     from'gh-r'      \
     sbin'git-sizer' \
   @github/git-sizer
@@ -150,10 +131,8 @@ out the beauty—and power—of the CLI.
 
 ```zsh
 zi for \
-    as'command' \
-    bpick"${bpick}" \
     from'gh-r'  \
-    sbin'glow* -> glow' \
+    sbin'**/glow' \
   charmbracelet/glow
 ```
 
@@ -165,8 +144,7 @@ user-provided test cases.
 ```zsh
 zi for \
     from'gh-r'  \
-    as'command' \
-    sbin'grex'  \
+    sbin'g*x -> grex'  \
   pemistahl/grex
 ```
 
@@ -195,7 +173,7 @@ zi for \
 ```zsh
 zi for \
     from'gh-r' \
-    sbin'**/hyperfine -> hyperfine' \
+    sbin'**/h*e -> hyperfine' \
   @sharkdp/hyperfine
 ```
 
@@ -229,6 +207,15 @@ zi for \
   ahmetb/kubectx
 ```
 
+### [LazyGit]
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'**/lazygit' \
+  jesseduffield/lazygit \
+```
+
 ### [neofetch](https://github.com/dylanaraps/neofetch)
 
 A command-line system information tool
@@ -246,8 +233,8 @@ zi for \
 
 ```zsh
 zi for \
-    bpick"${bpick}" \
-    sbin'**/bin/nvim -> nvim' \
+    from'gh-r' \
+    sbin'**/nvim -> nvim' \
     ver'nightly' \
   neovim/neovim
 ```
@@ -265,8 +252,8 @@ zi for \
 
 ```zsh
 zi for \
-    bpick"${bpick}" \
-    sbin'shfmt* -> shfmt' \
+    from'gh-r' \
+    sbin'**/sh* -> shfmt' \
   @mvdan/sh
 ```
 
