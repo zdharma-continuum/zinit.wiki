@@ -88,7 +88,7 @@ Command-line tool and terminal JSON viewer
 ```zsh
 zi for \
     from'gh-r'  \
-    sbin'**/fx -> fx' \
+    sbin'**/fx* -> fx' \
   @antonmedv/fx
 ```
 
