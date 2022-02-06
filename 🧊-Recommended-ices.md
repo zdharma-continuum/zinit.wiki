@@ -227,7 +227,7 @@ A simple terminal UI for git commands
 zi for \
     from'gh-r' \
     sbin'**/lazygit' \
-  jesseduffield/lazygit \
+  jesseduffield/lazygit
 ```
 
 ### [neofetch](https://github.com/dylanaraps/neofetch)
@@ -258,8 +258,7 @@ zi for \
 ```zsh
 zi for \
     from'gh-r' \
-    sbin'**/nvim -> nvim' \
-    ver'nightly' \
+    sbin'**/procs -> procs' \
   dalance/procs
 ```
 
