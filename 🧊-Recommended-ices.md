@@ -112,6 +112,17 @@ zi for \
   cli/cli
 ```
 
+### [git-mkver](https://github.com/idc101/git-mkver)
+
+Automatic Semantic Versioning for git-based software development
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'**/git-mkver' \
+  idc101/git-mkver
+```
+
 ### [git-sizer](https://github.com/github/git-sizer)
 
 Compute various size metrics for a Git repository, flagging those that might
@@ -207,7 +218,10 @@ zi for \
   ahmetb/kubectx
 ```
 
-### [LazyGit]
+### [LazyGit](https://github.com/jesseduffield/lazygit)
+
+A simple terminal UI for git commands
+
 
 ```zsh
 zi for \
@@ -239,6 +253,16 @@ zi for \
   neovim/neovim
 ```
 
+### [procs](https://github.com/dalance/procs)
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'**/nvim -> nvim' \
+    ver'nightly' \
+  dalance/procs
+```
+
 ### [ripgrep](https://github.com/burntSushi/ripgrep)
 
 ```zsh
@@ -255,6 +279,17 @@ zi for \
     from'gh-r' \
     sbin'**/sh* -> shfmt' \
   @mvdan/sh
+```
+
+### [starship](https://github.com/starship/starship)
+
+A minimal, blazing-fast, and infinitely customizable prompt for any shell!
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'**/starship -> starship' \
+  starship/starship
 ```
 
 ### [stow](https://github.com/aspiers/stow)
@@ -291,4 +326,15 @@ zi for \
 
 ```zsh
 bpick'*AppImage*'
+```
+
+### [tokei](https://github.com/XAMPPRocky/tokei)
+
+A program that displays statistics about your code
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'**/tokei -> tokei' \
+  XAMPPRocky/tokei
 ```
