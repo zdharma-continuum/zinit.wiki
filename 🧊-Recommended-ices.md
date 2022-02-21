@@ -22,9 +22,7 @@ zi for \
     atpull'%atclone' \
     from'gh-r' \
     if'[[ "$(uname -m)" == x86_64 ]]' \
-    light-mode \
     sbin'argocd* -> argocd' \
-    wait \
   argoproj/argo-cd
 ```
 
@@ -45,7 +43,7 @@ An experimental tool for linting and checking Makefiles
 zi for \
     from'gh-r' \
     sbin'checkmake* -> checkmake' \
-  mrtazz/checkmake \
+  mrtazz/checkmake
 ```
 
 ### [cmatrix](https://github.com/abishekvashok/cmatrix)
@@ -75,9 +73,9 @@ zi for \
 
 ```zsh
 zi for \
+    atclone'cp -vf completions/exa.zsh _exa'  \
     from'gh-r' \
     sbin'**/exa -> exa' \
-    atclone'cp -vf completions/exa.zsh _exa'  \
   ogham/exa
 ```
 
@@ -177,7 +175,7 @@ zi for \
     as'null' \
     atclone'%atpull' \
     atpull'
-      ./bin/brew update --preinstall \
+         ./bin/brew update --preinstall \
       && ln -sf $PWD/completions/zsh/_brew $ZINIT[COMPLETIONS_DIR] \
       && rm -f brew.zsh \
       && ./bin/brew shellenv --dummy-arg > brew.zsh \
@@ -186,7 +184,6 @@ zi for \
     nocompletions \
     sbin'bin/brew' \
     src'brew.zsh' \
-    wait \
   homebrew/brew
 ```
 
@@ -204,16 +201,14 @@ zi for \
 ```zsh
 zi for \
     atclone'
-      autoreconf -fi \
+         autoreconf -fi \
       && ./configure --with-oniguruma=builtin \
       && make \
       && ln -sfv $PWD/jq.1 $ZPFX/man/man1' \
     as'null' \
     from'gh-r' \
-    if'(( ! ${+commands[jq]} ))' \
-    lucid \
+    if"(( ! ${+commands[jq]} ))" \
     sbin'jq' \
-    wait \
   stedolan/jq
 ```
 
@@ -223,9 +218,7 @@ zi for \
 zi for \
     bpick'kubectx;kubens' \
     from'gh-r' \
-    light-mode \
     sbin'kubectx;kubens'  \
-    wait \
   ahmetb/kubectx
 ```
 
@@ -309,7 +302,7 @@ zi for \
     as'program' 
     atpull'%atclone'
     atclone"
-      autoreconf -iv \
+         autoreconf -iv \
       && ./configure --prefix=$ZPFX" \
     make'bin/stow' \
     pick"$ZPFX/bin/stow" \
@@ -324,9 +317,7 @@ accessed, and controlled from a single screen.
 ```zsh
 zi for \
     alias'tmux=$ZPFX/tmux' \
-    as'program' \
     from'gh-r' \
-    light-mode \
     mv'tmux* -> tmux' \
     pick'tmux' \
   @tmux/tmux
