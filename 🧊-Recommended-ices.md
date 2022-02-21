@@ -37,6 +37,17 @@ zi for \
   @sharkdp/bat \
 ```
 
+### [checkmake](https://github.com/mrtazz/checkmake)
+
+An experimental tool for linting and checking Makefiles
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'checkmake* -> checkmake' \
+  mrtazz/checkmake \
+```
+
 ### [cmatrix](https://github.com/abishekvashok/cmatrix)
 
 Terminal based "The Matrix" like implementation
