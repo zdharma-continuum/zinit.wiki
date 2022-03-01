@@ -2,12 +2,20 @@
 
 ## Setup
 
-Most if not all of the programs require `zinit-annex-gem-bin-node`.
-
 Add the following snippet as the first plugin in your configuration:
 
 ```zsh
 zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
+```
+
+The following snippet sets a variable to determine the correct binary to download. It isn't required, but as of 01/01/2022, zinit binary selection will choose the wrong binary for some projects. I'm working on a PR to address this.
+
+```zsh
+case "$OSTYPE" in
+  linux*) bpick='*((#s)|/)*(linux|musl)*((#e)|/)*' ;;
+  darwin*) bpick='*(macos|darwin)*' ;;
+  *) echo 'WARN: unsupported system -- some cli programs might not work' ;;
+esac
 ```
 
 ## Programs & Plugins list
@@ -225,7 +233,6 @@ zi for \
 ### [LazyGit](https://github.com/jesseduffield/lazygit)
 
 A simple terminal UI for git commands
-
 
 ```zsh
 zi for \
