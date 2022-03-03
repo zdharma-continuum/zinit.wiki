@@ -89,13 +89,24 @@ zi for \
 
 ### [fd](https://github.com/sharkdp/fd)
 
-A simple, fast and user-friendly alternative to 'find'.
+A simple, fast, and user-friendly alternative to 'find'.
 
 ```zsh
 zi for \
     from'gh-r'  \
     sbin'**/fd -> fd' \
   @sharkdp/fd
+```
+
+### [fogg](https://github.com/chanzuckerberg/fogg)
+
+Fogg is an opinionated tool for managing infrastructure-as-code repositories using Terraform.
+
+```zsh
+zi for \
+    from'gh-r'  \
+    sbin'**/f*g' \
+  chanzuckerberg/fogg
 ```
 
 ### [fx](https://github.com/antonmedv/fx)
