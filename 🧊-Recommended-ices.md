@@ -22,6 +22,8 @@ esac
 
 ### [argo cd](https://github.com/argoproj/argo-cd)
 
+Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.
+
 ```zsh
 zi for \
     as'completions' \
@@ -35,6 +37,8 @@ zi for \
 ```
 
 ### [bat](https://github.com/sharkdp/bat)
+
+A `cat(1)` clone with syntax highlighting and Git integration.
 
 ```zsh
 zi for \
@@ -70,6 +74,8 @@ zi for \
 
 ### [delta](https://github.com/dandavison/delta)
 
+A syntax-highlighting pager for git, diff, and grep output.
+
 ```zsh
 zi for \
     from'gh-r' \
@@ -77,7 +83,24 @@ zi for \
   dandavison/delta
 ```
 
+### [direnv](https://github.com/direnv/direnv)
+
+Load and unload environment variables depending on the current directory.
+
+```zsh
+zi for \
+    as"program" \
+    atclone'./direnv hook zsh > zhook.zsh' \
+    from"gh-r" \
+    light-mode \
+    mv"direnv* -> direnv" \
+    src'zhook.zsh' \
+  direnv/direnv
+```
+
 ### [exa](https://github.com/ogham/exa)
+
+exa is a modern replacement for ls.
 
 ```zsh
 zi for \
@@ -121,6 +144,8 @@ zi for \
 ```
 
 ### fzf
+
+fzf is a general-purpose command-line fuzzy finder.
 
 ```zsh
 zi for \
@@ -189,6 +214,8 @@ zi for \
 
 ### [homebrew](https://brew.sh/)
 
+The Missing Package Manager for macOS (or Linux).
+
 ```zsh
 zi for \
     as'null' \
@@ -208,6 +235,8 @@ zi for \
 
 ### [hyperfine](https://github.com/sharkdp/hyperfine)
 
+A command-line benchmarking tool.
+
 ```zsh
 zi for \
     from'gh-r' \
@@ -216,6 +245,8 @@ zi for \
 ```
 
 ### [jq](https://github.com/stedolan/jq)
+
+jq is a lightweight and flexible command-line JSON processor.
 
 ```zsh
 zi for \
@@ -267,6 +298,8 @@ zi for \
 
 ### [neovim](https://github.com/neovim/neovim)
 
+Vim-fork focused on extensibility and usability
+
 ```zsh
 zi for \
     from'gh-r' \
@@ -286,6 +319,8 @@ zi for \
 
 ### [ripgrep](https://github.com/burntSushi/ripgrep)
 
+ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+
 ```zsh
 zi for \
     from'gh-r' \
@@ -294,6 +329,8 @@ zi for \
 ```
 
 ### [shfmt](https://github.com/mvdan/sh)
+
+A shell parser, formatter, and interpreter. 
 
 ```zsh
 zi for \
