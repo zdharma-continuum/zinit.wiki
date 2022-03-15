@@ -98,6 +98,17 @@ zi for \
   direnv/direnv
 ```
 
+### [Dust](https://github.com/bootandy/dust)
+
+A more intuitive version of du in rust
+
+```zsh
+zi for \
+    from"gh-r" \
+    sbin"dust*/dust" \
+  @bootandy/dust
+```
+
 ### [exa](https://github.com/ogham/exa)
 
 exa is a modern replacement for ls.
@@ -152,6 +163,13 @@ zi for \
     from'gh-r'  \
     sbin'fzf'   \
   junegunn/fzf
+```
+
+#### fzf completion and key-bindings
+
+```zsh
+zi for \
+    https://github.com/junegunn/fzf/raw/master/shell/{'completion','key-bindings'}.zsh
 ```
 
 ### [gh](https://github.com/cli/cli)
@@ -231,6 +249,15 @@ zi for \
     sbin'bin/brew' \
     src'brew.zsh' \
   homebrew/brew
+```
+
+### Hugo
+
+```zsh
+zi for \
+    as"program" \
+    from"gh-r" \
+  @gohugoio/hugo
 ```
 
 ### [hyperfine](https://github.com/sharkdp/hyperfine)
