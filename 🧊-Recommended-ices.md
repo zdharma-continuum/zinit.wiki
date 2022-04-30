@@ -132,6 +132,25 @@ zi for \
   @sharkdp/fd
 ```
 
+### [fnm](https://github.com/Schniz/fnm)
+
+Fast and simple Node.js version manager, built with Rust.
+
+```zsh
+zi for \
+    as'completion' \
+    atclone"
+      ./fnm env --use-on-cd > fnmenv.zsh
+      ./fnm completions --shell zsh > _fnm.zsh" \
+    atpull'%atclone' \
+    blockf \
+    from'gh-r' \
+    nocompile \
+    pick'fnmenv.zsh' \
+    sbin'fnm' \
+  @Schniz/fnm
+```
+
 ### [fogg](https://github.com/chanzuckerberg/fogg)
 
 Fogg is an opinionated tool for managing infrastructure-as-code repositories using Terraform.
