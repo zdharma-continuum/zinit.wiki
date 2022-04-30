@@ -137,16 +137,14 @@ zi for \
 Fast and simple Node.js version manager, built with Rust.
 
 ```zsh
-zi for \
+zinit for \
     as'completion' \
-    atclone"
-      ./fnm env --use-on-cd > fnmenv.zsh
-      ./fnm completions --shell zsh > _fnm.zsh" \
+    atclone"./fnm completions --shell zsh > _fnm.zsh" \
+    atload'eval $(fnm env --shell zsh)' \
     atpull'%atclone' \
     blockf \
     from'gh-r' \
     nocompile \
-    pick'fnmenv.zsh' \
     sbin'fnm' \
   @Schniz/fnm
 ```
