@@ -8,6 +8,8 @@ zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 
 ## Programs & Plugins list
 
+In addition to the programs below, find 120+ more recipes (here)[https://github.com/zdharma-continuum/zinit/blob/main/tests/gh-r.zunit). 
+
 ### [argo cd](https://github.com/argoproj/argo-cd)
 
 Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.
