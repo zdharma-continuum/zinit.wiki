@@ -1,0 +1,1 @@
+Find issues opened in the original `zdharma/zinit` repository [here](https://issueexplorer.com/repo/zdharma/zinit)
