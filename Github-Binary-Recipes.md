@@ -314,6 +314,17 @@ zi for \
     sbin'**/lazygit' \
   jesseduffield/lazygit
 ```
+## mdBook
+
+Create book from markdown files. Like Gitbook but implemented in Rust
+
+```zsh
+zi for \
+  as'completions' \
+  atclone'mdbook completions zsh > _mdbook' \
+  sbin \
+  @rust-lang/mdBook
+```
 
 ### [neofetch](https://github.com/dylanaraps/neofetch)
 
@@ -325,18 +336,6 @@ zi for \
     atpull'%atclone' \
     make"-j PREFIX=${ZPRFX} install > /dev/null" \
     pick"neofetch" \
-  dylanaraps/neofetch
-```
-
-## mdBook
-
-Create book from markdown files. Like Gitbook but implemented in Rust
-
-```zsh
-zi for \
-  as'completions' \
-  atclone'mdbook completions zsh > _mdbook' \
-  sbin \
   dylanaraps/neofetch
 ```
 
