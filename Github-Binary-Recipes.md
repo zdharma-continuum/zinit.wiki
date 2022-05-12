@@ -6,16 +6,6 @@ Add the following snippet as the first plugin in your configuration:
 zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 ```
 
-The following snippet sets a variable to determine the correct binary to download. It isn't required, but as of 01/01/2022, zinit binary selection will choose the wrong binary for some projects. I'm working on a PR to address this.
-
-```zsh
-case "$OSTYPE" in
-  linux*) bpick='*((#s)|/)*(linux|musl)*((#e)|/)*' ;;
-  darwin*) bpick='*(macos|darwin)*' ;;
-  *) echo 'WARN: unsupported system -- some cli programs might not work' ;;
-esac
-```
-
 ## Programs & Plugins list
 
 ### [argo cd](https://github.com/argoproj/argo-cd)
