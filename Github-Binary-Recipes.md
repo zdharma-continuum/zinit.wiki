@@ -1,5 +1,3 @@
-# Programs & Plugin configurations
-
 ## Setup
 
 Add the following snippet as the first plugin in your configuration:
