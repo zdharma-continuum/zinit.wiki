@@ -328,6 +328,18 @@ zi for \
   dylanaraps/neofetch
 ```
 
+## mdBook
+
+Create book from markdown files. Like Gitbook but implemented in Rust
+
+```zsh
+zi for \
+  as'completions' \
+  atclone'mdbook completions zsh > _mdbook' \
+  sbin \
+  dylanaraps/neofetch
+```
+
 ### [neovim](https://github.com/neovim/neovim)
 
 Vim-fork focused on extensibility and usability
