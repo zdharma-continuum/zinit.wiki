@@ -1,11 +1,4 @@
-# Migrating from the zdharma repo to zdharma-continuum
-
-When psprint deleted the original repository, `zinit` and some other `zdharma` applications were
-broken. That is because `zinit` is set to pull from the `zdharma` repo, which is
-now gone. Plugins hosted by the `zdharma` organization were broken in the same way.
-
-To get rid of the git errors and to restore the ability to receive updates from this fork, follow
-these steps:
+After @psprint deleted the `zdharma` organization, Zinit and most annexes broke. To get rid of the git errors and receive updates from the `zdharma-continuum fork, follow these steps:
 
 1. Change all references to `zdharma`, `Zsh-Packages`, and `zinit-zsh` in your dotfiles
    (e.g.,`.zshrc`, `.zprofile`) to `zdharma-continuum`
@@ -31,7 +24,7 @@ find . -name '.git*' -type d -prune -name '.idea*' -type d -prune -o -type f -pr
     -e 's@/z-a-patch-dl@/zinit-annex-patch-dl@'
 ```
 
-2. In your Zinit git directory, update the git remote:
+2. Update the git remote in your `$ZINIT[BIN_DIR] directory:
 
 ```zsh
 cd $ZINIT[BIN_DIR] \
@@ -46,13 +39,7 @@ cd $ZINIT[BIN_DIR] \
 3. Start a new Zsh session, delete all Zinit plugins, and reinstall them
 
 ```zsh
-zinit delete --all --yes && \
-zinit update --urge
+zinit delete --all --yes && exec zsh
 ```
 
-Alternatively, you can reinstall `zinit` entirely and follow the installation instructions.
-[here](..#Install).
-
-# Legacy issues
-
-Find issues opened in `zdharma/zinit` [here](https://issueexplorer.com/repo/zdharma/zinit)
+Alternatively, you can reinstall `zinit` entirely and follow the installation instructions [here](..#Install).
