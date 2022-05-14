@@ -7,7 +7,9 @@ zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 ```
 
 # Recipes
-In addition to the programs below, find 120+ more recipes [here](https://github.com/zdharma-continuum/zinit/blob/main/tests/gh-r.zunit).
+
+In addition to the programs below, find 120+ more recipes
+[here](https://github.com/zdharma-continuum/zinit/blob/main/tests/gh-r.zunit).
 
 ### [argo cd](https://github.com/argoproj/argo-cd)
 
@@ -140,7 +142,8 @@ zinit for \
 
 ### [fogg](https://github.com/chanzuckerberg/fogg)
 
-Fogg is an opinionated tool for managing infrastructure-as-code repositories using Terraform.
+Fogg is an opinionated tool for managing infrastructure-as-code repositories
+using Terraform.
 
 ```zsh
 zi for \
@@ -266,6 +269,18 @@ zi for \
   @gohugoio/hugo
 ```
 
+### [hyper](https://github.com/vercel/hyper)
+
+A terminal built on web technologies
+
+```zsh
+zi for \
+    bpick'*.zip' \
+    from'gh-r' \
+    sbin'!**/bin/hyper' \
+  @vvercel/hyper
+```
+
 ### [hyperfine](https://github.com/sharkdp/hyperfine)
 
 A command-line benchmarking tool.
@@ -315,6 +330,7 @@ zi for \
     sbin'**/lazygit' \
   jesseduffield/lazygit
 ```
+
 ## [mdBook](https://github.com/rust-lang/mdBook)
 
 Create book from markdown files. Like Gitbook but implemented in Rust
@@ -363,7 +379,8 @@ zi for \
 
 ### [ripgrep](https://github.com/burntSushi/ripgrep)
 
-ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+ripgrep recursively searches directories for a regex pattern while respecting
+your gitignore
 
 ```zsh
 zi for \
@@ -374,7 +391,7 @@ zi for \
 
 ### [shfmt](https://github.com/mvdan/sh)
 
-A shell parser, formatter, and interpreter. 
+A shell parser, formatter, and interpreter.
 
 ```zsh
 zi for \
