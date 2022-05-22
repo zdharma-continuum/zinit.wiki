@@ -89,7 +89,9 @@ zi for \
   direnv/direnv
 ```
 
-### [Docker Buildx](https://github.com/docker/buildx)
+## Docker
+
+### [buildx](https://github.com/docker/buildx)
 
 Docker CLI plugin for extended build capabilities with BuildKit
 
@@ -102,7 +104,7 @@ zi for \
   @docker/buildx \
 ```
 
-### [Docker credential helpers](https://github.com/docker/docker-credential-helpers)
+### [credential helpers](https://github.com/docker/docker-credential-helpers)
 
 Programs to keep Docker login credentials safe by storing them in platform keystores
 
@@ -355,7 +357,7 @@ zi for \
   jesseduffield/lazygit
 ```
 
-## [mdBook](https://github.com/rust-lang/mdBook)
+### [mdBook](https://github.com/rust-lang/mdBook)
 
 Create book from markdown files. Like Gitbook but implemented in Rust
 
