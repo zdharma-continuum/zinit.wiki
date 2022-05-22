@@ -89,9 +89,9 @@ zi for \
   direnv/direnv
 ```
 
-## Docker
+### Docker
 
-### [buildx](https://github.com/docker/buildx)
+#### [buildx](https://github.com/docker/buildx)
 
 Docker CLI plugin for extended build capabilities with BuildKit
 
@@ -104,7 +104,7 @@ zi for \
   @docker/buildx \
 ```
 
-### [credential helpers](https://github.com/docker/docker-credential-helpers)
+#### [credential helpers](https://github.com/docker/docker-credential-helpers)
 
 Programs to keep Docker login credentials safe by storing them in platform keystores
 
@@ -115,7 +115,7 @@ zi for \
   @docker/docker-credential-helpers
 ```
 
-### [Dust](https://github.com/bootandy/dust)
+### [dust](https://github.com/bootandy/dust)
 
 A more intuitive version of du in rust
 
