@@ -3,8 +3,8 @@
 | Links                                                         |
 |---------------------------------------------------------------|
 | [NICHOLAS85/z-a-eval](https://github.com/NICHOLAS85/z-a-eval)                        |
-| https://github.com/NICHOLAS85/z-a-linkbin                     |
-| https://github.com/zdharma-continuum/zinit-annex-bin-gem-node |
+| [NICHOLAS85/z-a-linkbin](https://github.com/NICHOLAS85/z-a-linkbin)                     |
+| [zdharma-continuum/zinit-annex-bin-gem-node](https://github.com/zdharma-continuum/zinit-annex-bin-gem-node) |
 | https://github.com/zdharma-continuum/zinit-annex-default-ice  |
 | https://github.com/zdharma-continuum/zinit-annex-man          |
 | https://github.com/zdharma-continuum/zinit-annex-meta-plugins |
