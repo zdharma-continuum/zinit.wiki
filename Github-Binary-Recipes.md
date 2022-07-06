@@ -441,13 +441,12 @@ zi for \
 
 ```zsh
 zi for \
-    as'program' 
-    atpull'%atclone'
-    atclone"
-         autoreconf -iv \
-      && ./configure --prefix=$ZPFX" \
-    make'bin/stow' \
-    pick"$ZPFX/bin/stow" \
+    as'null' \
+    atclone'autoreconf -iv && ./configure --prefix=$PWD' \
+    atpull'%atclone' \
+    sbin'!**/stow' \
+    make'PREFIX=$PWD install' \
+    nocompile \
   @aspiers/stow
 ```
 
@@ -468,12 +467,6 @@ zi for \
     nocompile \
     ver'latest' \
   @tmux/tmux
-```
-
-*NOTE*: As of 2022-01-30T03:22:24-05:00, Linux users need to add additional ice.
-
-```zsh
-bpick'*AppImage*'
 ```
 
 ### [tokei](https://github.com/XAMPPRocky/tokei)
