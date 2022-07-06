@@ -465,6 +465,7 @@ zi for \
     id-as'tmux' \
     make'PREFIX=$PWD install'\
     nocompile \
+    sbin \
     ver'latest' \
   @tmux/tmux
 ```
