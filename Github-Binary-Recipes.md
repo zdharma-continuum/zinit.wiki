@@ -458,10 +458,15 @@ accessed, and controlled from a single screen.
 
 ```zsh
 zi for \
-    alias'tmux=$ZPFX/tmux' \
+    as'null' \
+    atclone'./configure --disable-utf8proc --prefix=$PWD' \
+    atpull'%atclone' \
+    extract'!' \
     from'gh-r' \
-    mv'tmux* -> tmux' \
-    pick'tmux' \
+    id-as'tmux' \
+    make'PREFIX=$PWD install'\
+    nocompile \
+    ver'latest' \
   @tmux/tmux
 ```
 
