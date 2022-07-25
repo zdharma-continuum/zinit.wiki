@@ -1,5 +1,3 @@
-# Recipes<a name="recipes"></a>
-
 <!-- mdformat-toc start --slug=github --maxlevel=6 --minlevel=2 -->
 
 - [Additional Recipes](#additional-recipes)
