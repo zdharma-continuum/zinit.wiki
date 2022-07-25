@@ -1,4 +1,56 @@
-## Setup
+# Recipes<a name="recipes"></a>
+
+<!-- mdformat-toc start --slug=github --maxlevel=6 --minlevel=2 -->
+
+- [Additional Recipes](#additional-recipes)
+- [Setup](#setup)
+  - [argo cd](#argo-cd)
+  - [bat](#bat)
+  - [checkmake](#checkmake)
+  - [cmatrix](#cmatrix)
+  - [delta](#delta)
+  - [direnv](#direnv)
+  - [Docker](#docker)
+    - [buildx](#buildx)
+    - [credential helpers](#credential-helpers)
+  - [dust](#dust)
+  - [exa](#exa)
+  - [fd](#fd)
+  - [fnm](#fnm)
+  - [fogg](#fogg)
+  - [fx](#fx)
+  - [fzf](#fzf)
+    - [fzf completion and key-bindings](#fzf-completion-and-key-bindings)
+  - [gh](#gh)
+  - [git-mkver](#git-mkver)
+  - [git-sizer](#git-sizer)
+  - [glow](#glow)
+  - [grex](#grex)
+  - [homebrew](#homebrew)
+  - [Hugo](#hugo)
+  - [hyper](#hyper)
+  - [hyperfine](#hyperfine)
+  - [jq](#jq)
+  - [kubectx](#kubectx)
+  - [LazyGit](#lazygit)
+  - [mdBook](#mdbook)
+  - [neofetch](#neofetch)
+  - [neovim](#neovim)
+  - [procs](#procs)
+  - [ripgrep](#ripgrep)
+  - [shfmt](#shfmt)
+  - [starship](#starship)
+  - [stow](#stow)
+  - [tmux](#tmux)
+  - [tokei](#tokei)
+
+<!-- mdformat-toc end -->
+
+## Additional Recipes<a name="additional-recipes"></a>
+
+Find 120+ more recipes [here](https://github.com/zdharma-continuum/zinit/blob/main/tests/gh-r.zunit).
+
+## Setup<a name="setup"></a>
 
 Add the following snippet as the first plugin in your configuration:
 
@@ -6,12 +58,7 @@ Add the following snippet as the first plugin in your configuration:
 zinit light-mode for zdharma-continuum/zinit-annex-bin-gem-node
 ```
 
-# Recipes
-
-In addition to the programs below, find 120+ more recipes
-[here](https://github.com/zdharma-continuum/zinit/blob/main/tests/gh-r.zunit).
-
-### [argo cd](https://github.com/argoproj/argo-cd)
+### [argo cd](https://github.com/argoproj/argo-cd)<a name="argo-cd"></a>
 
 Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.
 
@@ -27,7 +74,7 @@ zi for \
   argoproj/argo-cd
 ```
 
-### [bat](https://github.com/sharkdp/bat)
+### [bat](https://github.com/sharkdp/bat)<a name="bat"></a>
 
 A `cat(1)` clone with syntax highlighting and Git integration.
 
@@ -38,7 +85,7 @@ zi for \
   @sharkdp/bat \
 ```
 
-### [checkmake](https://github.com/mrtazz/checkmake)
+### [checkmake](https://github.com/mrtazz/checkmake)<a name="checkmake"></a>
 
 An experimental tool for linting and checking Makefiles
 
@@ -49,7 +96,7 @@ zi for \
   mrtazz/checkmake
 ```
 
-### [cmatrix](https://github.com/abishekvashok/cmatrix)
+### [cmatrix](https://github.com/abishekvashok/cmatrix)<a name="cmatrix"></a>
 
 Terminal based "The Matrix" like implementation
 
@@ -63,7 +110,7 @@ zi for \
   abishekvashok/cmatrix
 ```
 
-### [delta](https://github.com/dandavison/delta)
+### [delta](https://github.com/dandavison/delta)<a name="delta"></a>
 
 A syntax-highlighting pager for git, diff, and grep output.
 
@@ -74,7 +121,7 @@ zi for \
   dandavison/delta
 ```
 
-### [direnv](https://github.com/direnv/direnv)
+### [direnv](https://github.com/direnv/direnv)<a name="direnv"></a>
 
 Load and unload environment variables depending on the current directory.
 
@@ -89,9 +136,9 @@ zi for \
   direnv/direnv
 ```
 
-### Docker
+### Docker<a name="docker"></a>
 
-#### [buildx](https://github.com/docker/buildx)
+#### [buildx](https://github.com/docker/buildx)<a name="buildx"></a>
 
 Docker CLI plugin for extended build capabilities with BuildKit
 
@@ -104,7 +151,7 @@ zi for \
   @docker/buildx \
 ```
 
-#### [credential helpers](https://github.com/docker/docker-credential-helpers)
+#### [credential helpers](https://github.com/docker/docker-credential-helpers)<a name="credential-helpers"></a>
 
 Programs to keep Docker login credentials safe by storing them in platform keystores
 
@@ -115,7 +162,7 @@ zi for \
   @docker/docker-credential-helpers
 ```
 
-### [dust](https://github.com/bootandy/dust)
+### [dust](https://github.com/bootandy/dust)<a name="dust"></a>
 
 A more intuitive version of du in rust
 
@@ -126,7 +173,7 @@ zi for \
   @bootandy/dust
 ```
 
-### [exa](https://github.com/ogham/exa)
+### [exa](https://github.com/ogham/exa)<a name="exa"></a>
 
 exa is a modern replacement for ls.
 
@@ -138,7 +185,7 @@ zi for \
   ogham/exa
 ```
 
-### [fd](https://github.com/sharkdp/fd)
+### [fd](https://github.com/sharkdp/fd)<a name="fd"></a>
 
 A simple, fast, and user-friendly alternative to 'find'.
 
@@ -149,7 +196,7 @@ zi for \
   @sharkdp/fd
 ```
 
-### [fnm](https://github.com/Schniz/fnm)
+### [fnm](https://github.com/Schniz/fnm)<a name="fnm"></a>
 
 Fast and simple Node.js version manager, built with Rust.
 
@@ -166,7 +213,7 @@ zinit for \
   @Schniz/fnm
 ```
 
-### [fogg](https://github.com/chanzuckerberg/fogg)
+### [fogg](https://github.com/chanzuckerberg/fogg)<a name="fogg"></a>
 
 Fogg is an opinionated tool for managing infrastructure-as-code repositories
 using Terraform.
@@ -178,7 +225,7 @@ zi for \
   chanzuckerberg/fogg
 ```
 
-### [fx](https://github.com/antonmedv/fx)
+### [fx](https://github.com/antonmedv/fx)<a name="fx"></a>
 
 Command-line tool and terminal JSON viewer
 
@@ -189,7 +236,7 @@ zi for \
   @antonmedv/fx
 ```
 
-### fzf
+### fzf<a name="fzf"></a>
 
 fzf is a general-purpose command-line fuzzy finder.
 
@@ -200,14 +247,14 @@ zi for \
   junegunn/fzf
 ```
 
-#### fzf completion and key-bindings
+#### fzf completion and key-bindings<a name="fzf-completion-and-key-bindings"></a>
 
 ```zsh
 zi for \
     https://github.com/junegunn/fzf/raw/master/shell/{'completion','key-bindings'}.zsh
 ```
 
-### [gh](https://github.com/cli/cli)
+### [gh](https://github.com/cli/cli)<a name="gh"></a>
 
 GitHub’s official command-line tool
 
@@ -218,7 +265,7 @@ zi for \
   cli/cli
 ```
 
-### [git-mkver](https://github.com/idc101/git-mkver)
+### [git-mkver](https://github.com/idc101/git-mkver)<a name="git-mkver"></a>
 
 Automatic Semantic Versioning for git-based software development
 
@@ -229,7 +276,7 @@ zi for \
   idc101/git-mkver
 ```
 
-### [git-sizer](https://github.com/github/git-sizer)
+### [git-sizer](https://github.com/github/git-sizer)<a name="git-sizer"></a>
 
 Compute various size metrics for a Git repository, flagging those that might
 cause problems.
@@ -241,7 +288,7 @@ zi for \
   @github/git-sizer
 ```
 
-### [glow](https://github.com/charmbracelet/glow)
+### [glow](https://github.com/charmbracelet/glow)<a name="glow"></a>
 
 Glow is a terminal-based markdown reader designed from the ground up to bring
 out the beauty—and power—of the CLI.
@@ -253,7 +300,7 @@ zi for \
   charmbracelet/glow
 ```
 
-### [grex](https://github.com/pemistahl/grex)
+### [grex](https://github.com/pemistahl/grex)<a name="grex"></a>
 
 A command-line tool and library for generating regular expressions from
 user-provided test cases.
@@ -265,7 +312,7 @@ zi for \
   pemistahl/grex
 ```
 
-### [homebrew](https://brew.sh/)
+### [homebrew](https://brew.sh/)<a name="homebrew"></a>
 
 The Missing Package Manager for macOS (or Linux).
 
@@ -286,7 +333,7 @@ zi for \
   homebrew/brew
 ```
 
-### Hugo
+### Hugo<a name="hugo"></a>
 
 ```zsh
 zi for \
@@ -295,7 +342,7 @@ zi for \
   @gohugoio/hugo
 ```
 
-### [hyper](https://github.com/vercel/hyper)
+### [hyper](https://github.com/vercel/hyper)<a name="hyper"></a>
 
 A terminal built on web technologies
 
@@ -307,7 +354,7 @@ zi for \
   @vvercel/hyper
 ```
 
-### [hyperfine](https://github.com/sharkdp/hyperfine)
+### [hyperfine](https://github.com/sharkdp/hyperfine)<a name="hyperfine"></a>
 
 A command-line benchmarking tool.
 
@@ -318,7 +365,7 @@ zi for \
   @sharkdp/hyperfine
 ```
 
-### [jq](https://github.com/stedolan/jq)
+### [jq](https://github.com/stedolan/jq)<a name="jq"></a>
 
 jq is a lightweight and flexible command-line JSON processor.
 
@@ -336,7 +383,7 @@ zi for \
   stedolan/jq
 ```
 
-### [kubectx](https://github.com/ahmetb/kubectx)
+### [kubectx](https://github.com/ahmetb/kubectx)<a name="kubectx"></a>
 
 ```zsh
 zi for \
@@ -346,7 +393,7 @@ zi for \
   ahmetb/kubectx
 ```
 
-### [LazyGit](https://github.com/jesseduffield/lazygit)
+### [LazyGit](https://github.com/jesseduffield/lazygit)<a name="lazygit"></a>
 
 A simple terminal UI for git commands
 
@@ -357,7 +404,7 @@ zi for \
   jesseduffield/lazygit
 ```
 
-### [mdBook](https://github.com/rust-lang/mdBook)
+### [mdBook](https://github.com/rust-lang/mdBook)<a name="mdbook"></a>
 
 Create book from markdown files. Like Gitbook but implemented in Rust
 
@@ -369,7 +416,7 @@ zi for \
   @rust-lang/mdBook
 ```
 
-### [neofetch](https://github.com/dylanaraps/neofetch)
+### [neofetch](https://github.com/dylanaraps/neofetch)<a name="neofetch"></a>
 
 A command-line system information tool
 
@@ -382,7 +429,7 @@ zi for \
   dylanaraps/neofetch
 ```
 
-### [neovim](https://github.com/neovim/neovim)
+### [neovim](https://github.com/neovim/neovim)<a name="neovim"></a>
 
 Vim-fork focused on extensibility and usability
 
@@ -394,7 +441,7 @@ zi for \
   neovim/neovim
 ```
 
-### [procs](https://github.com/dalance/procs)
+### [procs](https://github.com/dalance/procs)<a name="procs"></a>
 
 ```zsh
 zi for \
@@ -403,7 +450,7 @@ zi for \
   dalance/procs
 ```
 
-### [ripgrep](https://github.com/burntSushi/ripgrep)
+### [ripgrep](https://github.com/burntSushi/ripgrep)<a name="ripgrep"></a>
 
 ripgrep recursively searches directories for a regex pattern while respecting
 your gitignore
@@ -415,7 +462,7 @@ zi for \
   BurntSushi/ripgrep
 ```
 
-### [shfmt](https://github.com/mvdan/sh)
+### [shfmt](https://github.com/mvdan/sh)<a name="shfmt"></a>
 
 A shell parser, formatter, and interpreter.
 
@@ -426,7 +473,7 @@ zi for \
   @mvdan/sh
 ```
 
-### [starship](https://github.com/starship/starship)
+### [starship](https://github.com/starship/starship)<a name="starship"></a>
 
 A minimal, blazing-fast, and infinitely customizable prompt for any shell!
 
@@ -437,7 +484,7 @@ zi for \
   starship/starship
 ```
 
-### [stow](https://github.com/aspiers/stow)
+### [stow](https://github.com/aspiers/stow)<a name="stow"></a>
 
 ```zsh
 zi for \
@@ -450,7 +497,7 @@ zi for \
   @aspiers/stow
 ```
 
-### [tmux](https://github.com/tmux/tmux)
+### [tmux](https://github.com/tmux/tmux)<a name="tmux"></a>
 
 A terminal multiplexer. It enables a number of terminals to be created,
 accessed, and controlled from a single screen.
@@ -470,7 +517,7 @@ zi for \
   @tmux/tmux
 ```
 
-### [tokei](https://github.com/XAMPPRocky/tokei)
+### [tokei](https://github.com/XAMPPRocky/tokei)<a name="tokei"></a>
 
 A program that displays statistics about your code
 
