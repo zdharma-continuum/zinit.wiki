@@ -349,7 +349,7 @@ zi for \
     bpick'*.zip' \
     from'gh-r' \
     sbin'!**/bin/hyper' \
-  @vvercel/hyper
+  @vercel/hyper
 ```
 
 ### [hyperfine](https://github.com/sharkdp/hyperfine)<a name="hyperfine"></a>
