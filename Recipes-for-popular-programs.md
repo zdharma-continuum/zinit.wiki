@@ -101,9 +101,9 @@ Terminal based "The Matrix" like implementation
 ```zsh
 zi for \
     as'program' \
-    atclone"./configure --prefix=$ZPRFX > /dev/null" \
+    atclone"./configure --prefix=$ZPFX > /dev/null" \
     atpull'%atclone' \
-    make"-j PREFIX=${ZPRFX} install > /dev/null" \
+    make"-j PREFIX=${ZPFX} install > /dev/null" \
     pick"cmatrix" \
   abishekvashok/cmatrix
 ```
@@ -422,7 +422,7 @@ A command-line system information tool
 zi for \
     as'program' \
     atpull'%atclone' \
-    make"-j PREFIX=${ZPRFX} install > /dev/null" \
+    make"-j PREFIX=${ZPFX} install > /dev/null" \
     pick"neofetch" \
   dylanaraps/neofetch
 ```
