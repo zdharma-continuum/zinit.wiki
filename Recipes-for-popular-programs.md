@@ -23,6 +23,7 @@
   - [git-mkver](#git-mkver)
   - [git-sizer](#git-sizer)
   - [glow](#glow)
+  - [golangci-lint](#golangci-lint)
   - [grex](#grex)
   - [homebrew](#homebrew)
   - [Hugo](#hugo)
@@ -296,6 +297,20 @@ zi for \
     from'gh-r'  \
     sbin'**/glow' \
   charmbracelet/glow
+```
+
+### [golangci-lint](https://github.com/golangci/golangci-lint)<a name="golangci-lint"></a>
+
+Fast linters Runner for Go
+
+```zsh
+zi for \
+    atclone'golangci-lint completion zsh > _golangci-lint' \
+    from'gh-r' \
+    light-mode \
+    nocompile \
+    sbin \
+  golangci/golangci-lint
 ```
 
 ### [grex](https://github.com/pemistahl/grex)<a name="grex"></a>
