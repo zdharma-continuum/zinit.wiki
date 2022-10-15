@@ -42,7 +42,7 @@
   - [stow](#stow)
   - [tmux](#tmux)
   - [tokei](#tokei)
-
+  - [xplr](#xplr)
 <!-- mdformat-toc end -->
 
 ## Additional Recipes<a name="additional-recipes"></a>
@@ -540,3 +540,16 @@ zi for \
     sbin'**/tokei -> tokei' \
   XAMPPRocky/tokei
 ```
+
+### [xplr](https://github.com/sayanarijit/xplr)<a name="xplr"></a>
+
+A hackable, minimal, fast TUI file explorer
+
+```zsh
+zi for \                                                                                                               <<<
+    from'gh-r' \
+    nocompile \
+    sbin'**/xplr -> xplr' \
+  sayanarijit/xplr
+```
+https://github.com/sayanarijit/xplr
