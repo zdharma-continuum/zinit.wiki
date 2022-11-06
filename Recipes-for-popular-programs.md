@@ -382,6 +382,18 @@ zi for \
 
 jq is a lightweight and flexible command-line JSON processor.
 
+#### Binary
+
+```zsh
+zi for \
+    from'gh-r' \
+    sbin'* -> jq' \
+    nocompile \
+  @stedolan/jq
+```
+
+#### Compile from source
+
 ```zsh
 zi for \
     atclone'
@@ -395,6 +407,7 @@ zi for \
     sbin'jq' \
   stedolan/jq
 ```
+
 
 ### [kubectx](https://github.com/ahmetb/kubectx)<a name="kubectx"></a>
 
