@@ -529,17 +529,10 @@ A terminal multiplexer. It enables a number of terminals to be created,
 accessed, and controlled from a single screen.
 
 ```zsh
-zi for \
-    as'null' \
-    atclone'./configure --disable-utf8proc --prefix=$PWD' \
-    atpull'%atclone' \
-    extract'!' \
-    from'gh-r' \
-    id-as'tmux' \
+zinit for \
+    configure'! --disable-utf8proc --prefix=$PWD' \
     make'PREFIX=$PWD install'\
-    nocompile \
     sbin \
-    ver'latest' \
   @tmux/tmux
 ```
 
