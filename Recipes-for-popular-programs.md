@@ -80,8 +80,10 @@ A `cat(1)` clone with syntax highlighting and Git integration.
 ```zsh
 zi for \
     from'gh-r' \
-    sbin'**/bat -> bat' \
-  @sharkdp/bat \
+    lbin'!' \
+    id-as \
+    null \
+  @sharkdp/bat   
 ```
 
 ### [checkmake](https://github.com/mrtazz/checkmake)<a name="checkmake"></a>
