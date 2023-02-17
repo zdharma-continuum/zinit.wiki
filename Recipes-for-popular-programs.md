@@ -196,8 +196,10 @@ A simple, fast, and user-friendly alternative to 'find'.
 
 ```zsh
 zi for \
-    from'gh-r'  \
-    sbin'**/fd -> fd' \
+    from'gh-r' \
+    lbin'!' \
+    id-as \
+    null \
   @sharkdp/fd
 ```
 
@@ -225,9 +227,11 @@ using Terraform.
 
 ```zsh
 zi for \
-    from'gh-r'  \
-    sbin'**/f*g' \
-  chanzuckerberg/fogg
+    from'gh-r' \
+    lbin'!' \
+    id-as \
+    null \
+  @chanzuckerberg/fogg
 ```
 
 ### [fx](https://github.com/antonmedv/fx)<a name="fx"></a>
