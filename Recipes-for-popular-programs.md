@@ -91,8 +91,10 @@ An experimental tool for linting and checking Makefiles
 ```zsh
 zi for \
     from'gh-r' \
-    sbin'checkmake* -> checkmake' \
-  mrtazz/checkmake
+    lbin'!checkmake* -> checkmake' \
+    id-as \
+    null \
+  @mrtazz/checkmake
 ```
 
 ### [cmatrix](https://github.com/abishekvashok/cmatrix)<a name="cmatrix"></a>
