@@ -171,8 +171,10 @@ A more intuitive version of du in rust
 
 ```zsh
 zi for \
-    from"gh-r" \
-    sbin"dust*/dust" \
+    from'gh-r' \
+    lbin'!' \
+    id-as \
+    null \
   @bootandy/dust
 ```
 
