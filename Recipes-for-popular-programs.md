@@ -399,7 +399,7 @@ zi for \
     from'gh-r' \
     sbin'* -> jq' \
     nocompile \
-  @stedolan/jq
+  @jqlang/jq
 ```
 
 #### Compile from source
@@ -415,7 +415,7 @@ zi for \
     from'gh-r' \
     if"(( ! ${+commands[jq]} ))" \
     sbin'jq' \
-  stedolan/jq
+  jqlang/jq
 ```
 
 
