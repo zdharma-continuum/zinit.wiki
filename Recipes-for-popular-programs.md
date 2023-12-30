@@ -521,10 +521,8 @@ accessed, and controlled from a single screen.
 
 ```zsh
 zinit for \
-    configure'--disable-utf8proc --prefix=$PWD --quiet' \
-    make'PREFIX=$PWD --quiet install'\
-    null \
-    sbin \
+    configure'--disable-utf8pro' \
+    make \
   @tmux/tmux
 ```
 
