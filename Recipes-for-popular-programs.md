@@ -405,16 +405,9 @@ zi for \
 #### Compile from source
 
 ```zsh
-zi for \
-    atclone'
-         autoreconf -fi \
-      && ./configure --with-oniguruma=builtin \
-      && make \
-      && ln -sfv $PWD/jq.1 $ZPFX/man/man1' \
-    as'null' \
-    from'gh-r' \
-    if"(( ! ${+commands[jq]} ))" \
-    sbin'jq' \
+zinit for \
+    configure'--with-oniguruma=builtin' \
+    make \
   jqlang/jq
 ```
 
@@ -457,12 +450,7 @@ zi for \
 A command-line system information tool
 
 ```zsh
-zi for \
-    as'program' \
-    atpull'%atclone' \
-    make"-j PREFIX=${ZPFX} install > /dev/null" \
-    pick"neofetch" \
-  dylanaraps/neofetch
+zinit make for @dylanaraps/neofetch
 ```
 
 ### [neovim](https://github.com/neovim/neovim)<a name="neovim"></a>
@@ -523,14 +511,7 @@ zi for \
 ### [stow](https://github.com/aspiers/stow)<a name="stow"></a>
 
 ```zsh
-zi for \
-    as'null' \
-    atclone'autoreconf -iv && ./configure --prefix=$PWD' \
-    atpull'%atclone' \
-    sbin'!**/stow' \
-    make'PREFIX=$PWD install' \
-    nocompile \
-  @aspiers/stow
+zinit build for @aspiers/stow
 ```
 
 ### [tmux](https://github.com/tmux/tmux)<a name="tmux"></a>
