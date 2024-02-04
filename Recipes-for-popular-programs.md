@@ -30,6 +30,8 @@
   - [hyper](#hyper)
   - [hyperfine](#hyperfine)
   - [jq](#jq)
+    - [Binary](#binary)
+    - [Compile from source](#compile-from-source)
   - [kubectx](#kubectx)
   - [LazyGit](#lazygit)
   - [mdBook](#mdbook)
@@ -41,8 +43,11 @@
   - [starship](#starship)
   - [stow](#stow)
   - [tmux](#tmux)
+    - [tmux-mem-cpu-load](#tmux-mem-cpu-load)
+    - [tmux + tmux-mem-cpu-load](#tmux--tmux-mem-cpu-load)
   - [tokei](#tokei)
   - [xplr](#xplr)
+
 <!-- mdformat-toc end -->
 
 ## Additional Recipes<a name="additional-recipes"></a>
@@ -83,7 +88,7 @@ zi for \
     lbin'!' \
     id-as \
     null \
-  @sharkdp/bat   
+  @sharkdp/bat
 ```
 
 ### [checkmake](https://github.com/mrtazz/checkmake)<a name="checkmake"></a>
@@ -392,7 +397,7 @@ zi for \
 
 jq is a lightweight and flexible command-line JSON processor.
 
-#### Binary
+#### Binary<a name="binary"></a>
 
 ```zsh
 zi for \
@@ -402,7 +407,7 @@ zi for \
   @jqlang/jq
 ```
 
-#### Compile from source
+#### Compile from source<a name="compile-from-source"></a>
 
 ```zsh
 zinit for \
@@ -410,7 +415,6 @@ zinit for \
     make \
   jqlang/jq
 ```
-
 
 ### [kubectx](https://github.com/ahmetb/kubectx)<a name="kubectx"></a>
 
@@ -521,8 +525,28 @@ accessed, and controlled from a single screen.
 
 ```zsh
 zinit for \
-    configure'--disable-utf8pro' \
+    configure'--disable-utf8proc' \
     make \
+  @tmux/tmux
+```
+
+#### [tmux-mem-cpu-load](https://github.com/thewtex/tmux-mem-cpu-load)<a name="tmux-mem-cpu-load"></a>
+
+CPU, RAM, and load monitor for use with tmux
+
+```zsh
+zinit for \
+    cmake \
+  @thewtex/tmux-mem-cpu-load
+```
+
+#### tmux + tmux-mem-cpu-load<a name="tmux--tmux-mem-cpu-load"></a>
+
+```zsh
+zinit id-as for \
+    cmake \
+  @thewtex/tmux-mem-cpu-load \
+    configure'--disable-utf8proc' make \
   @tmux/tmux
 ```
 
@@ -548,4 +572,4 @@ zi for \                                                                        
     sbin'**/xplr -> xplr' \
   sayanarijit/xplr
 ```
-https://github.com/sayanarijit/xplr
+
