@@ -319,13 +319,11 @@ zi for \
 Fast linters Runner for Go
 
 ```zsh
-zi for \
+zinit for \
     atclone'golangci-lint completion zsh > _golangci-lint' \
     from'gh-r' \
-    light-mode \
-    nocompile \
-    sbin \
-  golangci/golangci-lint
+    sbin'golangci-lint' \
+  @golangci/golangci-lint
 ```
 
 ### [grex](https://github.com/pemistahl/grex)<a name="grex"></a>
