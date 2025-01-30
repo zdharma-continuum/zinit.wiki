@@ -18,7 +18,6 @@
   - [fogg](#fogg)
   - [fx](#fx)
   - [fzf](#fzf)
-    - [fzf completion and key-bindings](#fzf-completion-and-key-bindings)
   - [gh](#gh)
   - [git-mkver](#git-mkver)
   - [git-sizer](#git-sizer)
@@ -257,15 +256,11 @@ fzf is a general-purpose command-line fuzzy finder.
 ```zsh
 zi for \
     from'gh-r'  \
-    sbin'fzf'   \
+    lbin'!fzf'  \
+    atclone'fzf --zsh > fzf.zsh' \
+    atpull'%atclone' \
+    src'fzf.zsh'
   junegunn/fzf
-```
-
-#### fzf completion and key-bindings<a name="fzf-completion-and-key-bindings"></a>
-
-```zsh
-zi for \
-    https://github.com/junegunn/fzf/raw/master/shell/{'completion','key-bindings'}.zsh
 ```
 
 ### [gh](https://github.com/cli/cli)<a name="gh"></a>
